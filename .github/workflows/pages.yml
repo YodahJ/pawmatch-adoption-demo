@@ -1,4 +1,4 @@
-name: Deploy PawMatch to Pages
+name: Deploy PawCircle to Pages
 
 on:
   push:

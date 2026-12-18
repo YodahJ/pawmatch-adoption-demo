@@ -1,4 +1,4 @@
-# PawMatch
+# PawCircle
 
 A polished demo of an adoption matching experience powered by a gradient boosted
 pet-adoption model. It lets judges explore pet and lifestyle preferences, then
