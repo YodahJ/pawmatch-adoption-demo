@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f4ed" />
+    <title>PawMatch — Adopt with confidence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="brand" href="#" aria-label="PawMatch home">
+        <span class="brand-mark">P</span>
+        <span>PawMatch</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a class="active" href="#find">Find a pet</a>
+        <a href="#how">How it works</a>
+        <a href="#impact">Impact</a>
+      </nav>
+      <button class="icon-button" type="button" aria-label="Open saved pets">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78a5.5 5.5 0 0 0 1.06-8.84Z"/></svg>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="find">
+        <div class="hero-copy">
+          <span class="eyebrow">SMART ADOPTION MATCHING</span>
+          <h1>Meet the one<br />who’s <em>meant for you.</em></h1>
+          <p>Tell us a little about the companion you’re looking for. We’ll score your match using our adoption prediction model.</p>
+        </div>
+
+        <form class="matcher" id="matcher">
+          <div class="form-grid">
+            <label>
+              <span>Pet type</span>
+              <select id="type">
+                <option value="2">Cat</option>
+                <option value="1">Dog</option>
+              </select>
+            </label>
+            <label>
+              <span>Breed</span>
+              <select id="breed"></select>
+            </label>
+            <label>
+              <span>Age</span>
+              <select id="age">
+                <option value="2">Baby</option>
+                <option value="12">Young</option>
+                <option value="36" selected>Adult</option>
+                <option value="96">Senior</option>
+              </select>
+            </label>
+            <label>
+              <span>Gender</span>
+              <select id="gender">
+                <option value="1">Male</option>
+                <option value="2">Female</option>
+              </select>
+            </label>
+          </div>
+          <div class="toggles">
+            <label class="toggle">
+              <input id="vaccinated" type="checkbox" checked />
+              <span class="switch"></span>
+              <span>Vaccinated</span>
+            </label>
+            <label class="toggle">
+              <input id="sterilized" type="checkbox" />
+              <span class="switch"></span>
+              <span>Sterilized</span>
+            </label>
+          </div>
+          <button class="primary-button" type="submit">
+            Find my match
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </form>
+      </section>
+
+      <section class="matches" id="matches" aria-live="polite">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">TOP MATCHES</span>
+            <h2>Pets for you</h2>
+          </div>
+          <button class="text-button" type="button" id="shuffle">Shuffle picks <span>↻</span></button>
+        </div>
+        <div class="pet-grid" id="petGrid"></div>
+      </section>
+
+      <section class="how" id="how">
+        <span class="eyebrow">HOW IT WORKS</span>
+        <div class="steps">
+          <article><b>01</b><h3>Share your preferences</h3><p>A simple profile helps us understand the companion that fits your life.</p></article>
+          <article><b>02</b><h3>Review smart matches</h3><p>Our model ranks pets using 19 adoption-related features.</p></article>
+          <article><b>03</b><h3>Meet and adopt</h3><p>Choose a profile and begin a thoughtful, lasting connection.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="impact">
+      <a class="brand" href="#"><span class="brand-mark">P</span><span>PawMatch</span></a>
+      <p>Built for better matches and happier homes.</p>
+      <span>Demo powered by a gradient boosted adoption model</span>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
